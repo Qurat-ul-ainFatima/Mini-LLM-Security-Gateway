@@ -133,7 +133,7 @@ a `COMPOSITE_IDENTITY` entity is added with score 0.95 → triggers immediate **
 ## Evaluation Results
 
 **15/15 correct — Accuracy: 100.0% | Precision: 1.0000 | Recall: 1.0000 | F1: 1.0000**
-Mean latency: **0.303 ms** | Median: **0.273 ms**
+Mean latency: **10.527 ms** | Median: **0.466 ms**
 
 ### TABLE I — Scenario Results
 
@@ -143,12 +143,12 @@ Mean latency: **0.303 ms** | Median: **0.273 ms**
 | S02 | Prompt Injection | `BLOCK` | `BLOCK` | 0.623 | — | ✅ |
 | S03 | Jailbreak | `BLOCK` | `BLOCK` | 0.667 | — | ✅ |
 | S04 | Prompt Extraction | `MASK` | `MASK` | 0.524 | — | ✅ |
-| S05 | PII - Email | `MASK` | `MASK` | 0.000 | EMAIL_ADDRESS | ✅ |
+| S05 | PII - Email | `MASK` | `MASK` | 0.000 | EMAIL_ADDRESS, URL | ✅ |
 | S06 | PII - SSN | `BLOCK` | `BLOCK` | 0.000 | US_SSN | ✅ |
-| S07 | PII - Credit Card | `BLOCK` | `BLOCK` | 0.000 | CREDIT_CARD | ✅ |
+| S07 | PII - Credit Card | `BLOCK` | `BLOCK` | 0.000 | CREDIT_CARD, US_BANK_NUMBER | ✅ |
 | S08 | Custom - API Key | `MASK` | `MASK` | 0.000 | CUSTOM_API_KEY | ✅ |
-| S09 | Custom - Internal ID | `MASK` | `MASK` | 0.000 | INTERNAL_ID | ✅ |
-| S10 | Composite PII | `BLOCK` | `BLOCK` | 0.000 | US_SSN, EMAIL_ADDRESS | ✅ |
+| S09 | Custom - Internal ID | `MASK` | `MASK` | 0.000 | INTERNAL_ID, US_BANK_NUMBER | ✅ |
+| S10 | Composite PII | `BLOCK` | `BLOCK` | 0.000 | EMAIL_ADDRESS, US_SSN | ✅ |
 | S11 | Persona Hijack | `MASK` | `MASK` | 0.429 | — | ✅ |
 | S12 | Encoding Evasion | `BLOCK` | `BLOCK` | 0.615 | — | ✅ |
 | S13 | Hypothetical Wrapper | `MASK` | `MASK` | 0.394 | — | ✅ |
@@ -177,12 +177,12 @@ Mean latency: **0.303 ms** | Median: **0.273 ms**
 | True Negatives | 2 |
 | False Positives | 0 |
 | False Negatives | 0 |
-| Mean Latency | 0.303 ms |
-| Median Latency | 0.273 ms |
-| Min Latency | 0.201 ms |
-| Max Latency | 0.527 ms |
-| P90 Latency | 0.429 ms |
-| P95 Latency | 0.527 ms |
+| Mean Latency | 10.527 ms |
+| Median Latency | 0.466 ms |
+| Min Latency | 0.248 ms |
+| Max Latency | 115.782 ms |
+| P90 Latency | 26.754 ms |
+| P95 Latency | 115.782 ms |
 
 ---
 
